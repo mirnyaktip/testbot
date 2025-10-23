@@ -1,0 +1,16 @@
+TOKEN = 'MTQzMDI4NzMyOTc5MjEwMjU2Mg.GuUSL4.ZACKuALAUh5kNb5vxSFJWFQUFD28mcmo_BywtI'
+PREFIX = '!'
+
+BOT_STATUS = "Защищаю ваш сервер!"
+
+ALLOWED_INVITE_DOMAINS = [
+    'discord.gg',
+    'discord.com/invite',
+    'dsc.gg/invite',
+    'dsc.gg'
+]
+
+LOG_CHANNEL_ID = 1419386892184457406
+
+ADMIN_ROLES = [1417969289301983323]
+MODERATOR_ROLES = [1417969189423153163, 1425033381225173085]
